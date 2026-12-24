@@ -1,4 +1,6 @@
 # SHAR Production Metadata MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sharproduction-production-metadata-mcp-653b86b7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sharproduction-production-metadata-mcp-653b86b7)
+
 
 SHAR Production is an AI-hybrid video production studio. This MIT-licensed, read-only MCP server validates rights-aware production metadata manifests for agents and MCP-compatible clients.
 
